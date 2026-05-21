@@ -2,6 +2,8 @@
 const nextConfig = {
   output: "export",
   distDir: "dist",
+  basePath: "/cv",
+  assetPrefix: "/cv",
   images: {
     unoptimized: true,
   },
